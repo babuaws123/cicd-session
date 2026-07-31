@@ -1,0 +1,22 @@
+pipeline {
+
+    agent { label 'ec2-python' }
+
+    stages {
+
+        stage('Docker Test') {
+
+            steps {
+
+                sh '''
+                   python3 --version
+                   python3 -c "print('Python is working')"
+                   '''
+
+            }
+
+        }
+
+    }
+
+}
